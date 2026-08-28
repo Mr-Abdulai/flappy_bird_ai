@@ -1,0 +1,97 @@
+{
+  "experiment_name": "Headless_Benchmark",
+  "population_size": 100,
+  "mutation_rate": 0.08,
+  "mutation_strength": 0.2,
+  "difficulty": "CURRICULUM",
+  "seed": 42,
+  "generations_completed": 8,
+  "final_best_fitness": 10267.440510353284,
+  "final_avg_fitness": 2102.2748235334834,
+  "final_max_distance": 6430.509392693552,
+  "final_gates_passed": 19,
+  "all_time_best_fitness": 17576.938751553305,
+  "elapsed_seconds": 16.12,
+  "history": [
+    {
+      "generation": 1,
+      "best_fitness": 2432.312528522453,
+      "avg_fitness": 373.6469285599477,
+      "best_distance": 1624.2141730170677,
+      "obstacles_passed": 4,
+      "all_time_best_fitness": 2432.312528522453,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 2,
+      "best_fitness": 2964.5458599328663,
+      "avg_fitness": 650.9644414402544,
+      "best_distance": 1950.6647363182628,
+      "obstacles_passed": 5,
+      "all_time_best_fitness": 2964.5458599328663,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 3,
+      "best_fitness": 3995.7355339308547,
+      "avg_fitness": 908.5544755434269,
+      "best_distance": 2580.0776737974666,
+      "obstacles_passed": 7,
+      "all_time_best_fitness": 3995.7355339308547,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 4,
+      "best_fitness": 17576.938751553305,
+      "avg_fitness": 1904.3843783855702,
+      "best_distance": 10911.170070695902,
+      "obstacles_passed": 33,
+      "all_time_best_fitness": 17576.938751553305,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 5,
+      "best_fitness": 8713.899254181257,
+      "avg_fitness": 1196.713070752673,
+      "best_distance": 5471.080104165663,
+      "obstacles_passed": 16,
+      "all_time_best_fitness": 17576.938751553305,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 6,
+      "best_fitness": 9753.531083228298,
+      "avg_fitness": 1533.6270179153767,
+      "best_distance": 6110.832494821229,
+      "obstacles_passed": 18,
+      "all_time_best_fitness": 17576.938751553305,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 7,
+      "best_fitness": 10267.440510353284,
+      "avg_fitness": 1997.584066139266,
+      "best_distance": 6430.509392693552,
+      "obstacles_passed": 19,
+      "all_time_best_fitness": 17576.938751553305,
+      "num_species": 1,
+      "is_thermal_burst": false
+    },
+    {
+      "generation": 8,
+      "best_fitness": 10267.440510353284,
+      "avg_fitness": 2102.2748235334834,
+      "best_distance": 6430.509392693552,
+      "obstacles_passed": 19,
+      "all_time_best_fitness": 17576.938751553305,
+      "num_species": 1,
+      "is_thermal_burst": true
+    }
+  ]
+}

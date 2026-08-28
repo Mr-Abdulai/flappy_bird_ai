@@ -1,0 +1,57 @@
+{
+  "experiment_name": "High Mutation (Rate 0.15, Str 0.35)",
+  "population_size": 150,
+  "mutation_rate": 0.15,
+  "mutation_strength": 0.35,
+  "difficulty": "NORMAL",
+  "seed": 42,
+  "generations_completed": 5,
+  "final_best_fitness": 4122.085707221658,
+  "final_avg_fitness": 524.5111553080341,
+  "final_max_distance": 2905.2557072216578,
+  "final_gates_passed": 8,
+  "all_time_best_fitness": 4122.085707221658,
+  "elapsed_seconds": 7.1,
+  "history": [
+    {
+      "generation": 1,
+      "best_fitness": 2703.9105456065117,
+      "avg_fitness": 321.03496100947075,
+      "best_distance": 1942.690545606512,
+      "obstacles_passed": 5,
+      "all_time_best_fitness": 2703.9105456065117
+    },
+    {
+      "generation": 2,
+      "best_fitness": 2711.707427705013,
+      "avg_fitness": 441.1652574292935,
+      "best_distance": 1951.064927705013,
+      "obstacles_passed": 5,
+      "all_time_best_fitness": 2711.707427705013
+    },
+    {
+      "generation": 3,
+      "best_fitness": 2711.707427705013,
+      "avg_fitness": 485.97970319218217,
+      "best_distance": 1951.064927705013,
+      "obstacles_passed": 5,
+      "all_time_best_fitness": 2711.707427705013
+    },
+    {
+      "generation": 4,
+      "best_fitness": 2711.707427705013,
+      "avg_fitness": 466.06602350594613,
+      "best_distance": 1951.064927705013,
+      "obstacles_passed": 5,
+      "all_time_best_fitness": 2711.707427705013
+    },
+    {
+      "generation": 5,
+      "best_fitness": 4122.085707221658,
+      "avg_fitness": 524.5111553080341,
+      "best_distance": 2905.2557072216578,
+      "obstacles_passed": 8,
+      "all_time_best_fitness": 4122.085707221658
+    }
+  ]
+}
